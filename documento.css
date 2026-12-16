@@ -1,0 +1,34 @@
+/* Estilos das páginas de termos e privacidade (arquivo único, não depende do resto do painel) */
+:root {
+  color-scheme: dark;
+  --fundo: #09090b;
+  --superficie-2: #18181b;
+  --texto: #f4f4f5;
+  --suave: #9b9ba5;
+  --destaque: #f5c518;
+  --fonte: "Manrope", "Segoe UI", system-ui, sans-serif;
+}
+:root[data-tema="claro"] { color-scheme: light; --fundo: #f3f4f7; --superficie-2: #f1f2f5; --texto: #17171c; --suave: #5f6070; }
+:root[data-tema="meia-noite"] { --fundo: #060a16; --superficie-2: #131c38; --texto: #e8edff; --suave: #8f9cc6; }
+:root[data-destaque="azul"] { --destaque: #2563eb; }
+:root[data-destaque="verde"] { --destaque: #22c55e; }
+:root[data-destaque="roxo"] { --destaque: #7c3aed; }
+:root[data-destaque="vermelho"] { --destaque: #dc2626; }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 15px/1.55 var(--fonte); }
+h1, h2 { margin: 0; line-height: 1.2; }
+h1 { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.02em; }
+a { color: inherit; }
+code { background: var(--superficie-2); padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+
+.documento { max-width: 720px; margin: 7vh auto 10vh; padding: 0 20px; line-height: 1.75; }
+.documento h1 { margin: 18px 0 6px; }
+.documento h2 { margin: 34px 0 8px; font-size: 1.15rem; font-weight: 800; }
+.documento p, .documento ul { margin: 0 0 12px; }
+.documento ul { padding-left: 22px; }
+.documento li { margin-bottom: 6px; }
+.documento a { color: var(--texto); }
+.documento .atualizado { color: var(--suave); font-size: 0.9rem; }
+.documento .voltar { font-weight: 700; text-decoration: none; color: var(--suave); }
